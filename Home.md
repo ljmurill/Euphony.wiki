@@ -1,4 +1,4 @@
-#Welcome to the Euphony!
+# Welcome to the Euphony!
 
 Based on the website SoundCloud, Euphony is a place where anybody can upload and listen to songs as well as comment on songs.
 
