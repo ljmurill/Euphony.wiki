@@ -14,7 +14,7 @@
 | ------------- | ------------- | --------------- |
 | id            | serial      |  primary key, not null  |
 | userId | integer  | not null, foreign key references Users |
-| title | string | not null |
+| title | string(150) | not null |
 | imageUrl | string | not null|
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
@@ -25,7 +25,7 @@
 | id            | serial      |  primary key, not null  |
 | userId | integer  | not null, foreign key references Users |
 | albumId | integer  | not null, foreign key references Albums |
-| title | string | not null |
+| title | string(150) | not null |
 | url | string | not null|
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
