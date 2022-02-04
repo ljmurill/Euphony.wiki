@@ -23,7 +23,7 @@
 | ------------- | ------------- | --------------- |
 | id            | serial      |  primary key, not null  |
 | userId | integer  | not null, foreign key references Users |
-| albumId | integer  | not null, foreign key references Albums |
+| albumId | integer  | nullable, foreign key references Albums |
 | title | string(150) | not null |
 | url | string | not null|
 | createdAt | datetime | not null |
