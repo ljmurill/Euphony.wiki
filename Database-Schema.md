@@ -39,3 +39,5 @@
 | body | text | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
+
+`<iframe width="560" height="315" src='https://dbdiagram.io/embed/61fd940585022f4ee53fbcc6'> </iframe>`
