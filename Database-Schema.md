@@ -1,5 +1,3 @@
-![image](https://user-images.githubusercontent.com/72574258/152608043-ccd0d889-04a4-4230-a327-88e64e0cdbbb.png)
-
 ## Users 
 | name | data type | constraints |
 | ------------- | ------------- | --------------- |
@@ -41,3 +39,4 @@
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
+![image](https://user-images.githubusercontent.com/72574258/152608043-ccd0d889-04a4-4230-a327-88e64e0cdbbb.png)
