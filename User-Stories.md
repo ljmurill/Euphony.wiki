@@ -1,6 +1,6 @@
 # Users 
 ## Sign Up
-* As an unregistered user, I want to be able to sign up for Euphony, so I can post songs, comment on songs and listen to songs.
+* As an unregistered user, I want to be able to sign up for Euphony, so I can post songs and listen to songs.
 ### Acceptance Criteria  
 * When I click on the sign-up button
     * I will be taken to a sign up form 
@@ -9,7 +9,7 @@
 * If I enter invalid data I want to know which data was invalid and have the valid data repopulate.
 
 ## Log in
-* As a registered user, I want to be able to log into Euphony, so I can post, listen, and comment. 
+* As a registered user, I want to be able to log into Euphony, so I can post and listen to songs. 
 ### Acceptance Criteria
 * When I click the log in button
     * I will be taken to the login form.
