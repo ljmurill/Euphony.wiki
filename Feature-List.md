@@ -18,9 +18,3 @@
 * Users will be able to listen to the full song.
 * Songs will play continuously until users stops music.
 * Songs will play continuously randomly.
-
-## 5. Comments 
-* Logged in users will be able to read comments on songs.
-* Logged in users will be able to create comments on songs.
-* Logged in users will be able to edit their comments.
-* Logged in users will be able to delete their comments.
