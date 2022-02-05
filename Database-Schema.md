@@ -29,14 +29,5 @@
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
-## Comments 
-| name | data type | constraints |
-| ------------- | ------------- | --------------- |
-| id            | serial      |  primary key, not null  |
-| userId | integer  | not null, foreign key references Users |
-| songId | integer  | not null, foreign key references Songs |
-| body | text | not null |
-| createdAt | datetime | not null |
-| updatedAt | datetime | not null |
 
 ![image](https://user-images.githubusercontent.com/72574258/152608043-ccd0d889-04a4-4230-a327-88e64e0cdbbb.png)
