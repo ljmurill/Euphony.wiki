@@ -30,4 +30,4 @@
 | updatedAt | datetime | not null |
 
 
-![image](https://user-images.githubusercontent.com/72574258/152608043-ccd0d889-04a4-4230-a327-88e64e0cdbbb.png)
+![Image](https://user-images.githubusercontent.com/72574258/152619361-775088ad-5fe7-4bc7-9d65-592aac1664fb.png)
