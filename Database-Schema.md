@@ -40,3 +40,5 @@
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
+![DataSchema](https://user-images.githubusercontent.com/72574258/153506272-7ce84702-beb3-4913-b970-a0eab92758c3.png)
+
