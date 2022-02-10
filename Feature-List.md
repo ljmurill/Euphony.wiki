@@ -14,7 +14,8 @@
 * Logged-in users can edit their songs.
 * Logged-in users can delete their songs.
 
-## 4. Continuous Play
-* Users will be able to listen to the full song.
-* Songs will play continuously until users stops music.
-* Songs will play continuously randomly.
+## 4. Comments
+* Logged-in users can view all comments that belong to a song.
+* Logged-in user can create new comments on songs.
+* Logged-in users can edit their comments.
+* Logged-in users can delete their comments.
